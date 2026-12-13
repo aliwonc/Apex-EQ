@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/0f91e9e3-cdbe-4d80-9314-cad6957fb4e1
+
 <p align="center"><img src="banner.gif" alt="Apex EQ" width="100%"></p>
 
 <div align="center">
@@ -12,6 +16,10 @@
 </div>
 
 <!-- VIDEO: drag your mp4 onto the empty line below -->
+
+
+
+https://github.com/user-attachments/assets/73cb922d-60e1-4d68-bf5d-e30bd2f3925c
 
 
 ---
