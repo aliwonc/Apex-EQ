@@ -4,7 +4,7 @@
 
 [English](#english) · [Türkçe](#türkçe)
 
-![Apex EQ](images/main.png)
+![Apex EQ](main.png)
 
 ---
 
@@ -37,7 +37,7 @@ Apex EQ is a licensed equalizer plugin with dynamic processing, spectrum matchin
 
 Apex EQ is commercial software and requires a license. All rights reserved.
 
-**To get a license:** CONTACT_HERE
+**To get a license:** Discord = Aliwonc
 
 ---
 
@@ -70,9 +70,9 @@ Apex EQ; dinamik işleme, spektrum eşleştirme ve referans araçları sunan lis
 
 Apex EQ ticari bir yazılımdır ve lisans gerektirir. Tüm hakları saklıdır.
 
-**Lisans almak için:** CONTACT_HERE
+**Lisans almak için:** Discord = Aliwonc
 
 ---
 
-![EQ Match](images/eq-match.png)
-![Languages](images/languages.png)
+![EQ Match](eq-match.png)
+![Languages](languages.png)
